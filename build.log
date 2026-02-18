@@ -1,10 +1,28 @@
-/home/archuser/.arduino15/packages/esp32/tools/esp-x32/2511/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld: /home/archuser/.cache/arduino/cores/esp32_esp32_esp32s3_73f2b9783fb876bb7f1a905b67079043/core.a(main.cpp.o):(.literal._Z8loopTaskPv+0xc): undefined reference to `_Z5setupv'
-/home/archuser/.arduino15/packages/esp32/tools/esp-x32/2511/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld: /home/archuser/.cache/arduino/cores/esp32_esp32_esp32s3_73f2b9783fb876bb7f1a905b67079043/core.a(main.cpp.o):(.literal._Z8loopTaskPv+0x10): undefined reference to `_Z4loopv'
-/home/archuser/.arduino15/packages/esp32/tools/esp-x32/2511/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld: /home/archuser/.cache/arduino/cores/esp32_esp32_esp32s3_73f2b9783fb876bb7f1a905b67079043/core.a(main.cpp.o): in function `_Z8loopTaskPv':
-/home/archuser/.arduino15/packages/esp32/hardware/esp32/3.3.7/cores/esp32/main.cpp:63:(.text._Z8loopTaskPv+0x22): undefined reference to `_Z5setupv'
-/home/archuser/.arduino15/packages/esp32/tools/esp-x32/2511/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld: /home/archuser/.arduino15/packages/esp32/hardware/esp32/3.3.7/cores/esp32/main.cpp:71:(.text._Z8loopTaskPv+0x3b): undefined reference to `_Z4loopv'
-collect2: error: ld returned 1 exit status
-
-[92mUsed platform[0m [92mVersion[0m [90mPath[0m
-[93mesp32:esp32[0m   3.3.7   [90m/home/archuser/.arduino15/packages/esp32/hardware/esp32/3.3.7[0m
-Error during build: exit status 1
+Rebooting...                                                                                                      
+ESP-ROM:esp32s3-20210327                                                                                          
+Build:Mar 27 2021                                                                                                 
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)                                                           
+Saved PC:0x4037889a                                                                                               
+SPIWP:0xee                                                                                                        
+mode:DIO, clock div:1                                                                                             
+load:0x3fce2820,len:0x10cc                                                                                        
+load:0x403c8700,len:0xc2c                                                                                         
+load:0x403cb700,len:0x30c0                                                                                        
+entry 0x403c88b8                                                                                                  
+Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.                               
+                                                                                                                  
+Core  1 register dump:                                                                                            
+PC      : 0x42002c37  PS      : 0x00060530  A0      : 0x82002d10  A1      : 0x3fcebd10                            
+A2      : 0x3fc97768  A3      : 0x00000000  A4      : 0x0000000c  A5      : 0x0000000b                            
+A6      : 0x000000ff  A7      : 0x60004000  A8      : 0x00000010  A9      : 0x08000000                            
+A10     : 0x3fc9787c  A11     : 0x019bfcc0  A12     : 0x00000001  A13     : 0x00000000                            
+A14     : 0x019bfcc0  A15     : 0x3fcebce8  SAR     : 0x00000009  EXCCAUSE: 0x0000001d                            
+EXCVADDR: 0x00000010  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0xffffffff                            
+                                                                                                                  
+                                                                                                                  
+Backtrace: 0x42002c34:0x3fcebd10 0x42002d0d:0x3fcebd40 0x42001dc5:0x3fcebd60 0x42006df1:0x3fcebd80 0x4037b2bd:0x30
+                                                                                                                  
+                                                                                                                  
+                                                                                                                  
+                                                                                                                  
+ELF file SHA256: 8c770ce07  
